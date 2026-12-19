@@ -531,7 +531,8 @@ body {
 }
 
 .start-menu button {
-    width: 100%;
+    width: 64px;
+    height: 64px;
     padding: 10px 6px;
 
     background-color: #506a40;
@@ -553,20 +554,19 @@ body {
     color: #80193b;
 }
 
-.start-menu img {
-    width: 64px;
-    height: 64px;
-}
 
 .clock {
     white-space: pre-line;
     text-align: center;
     color: #4a77c9;
-    font-size: 16px;
     margin-right: 18px;
     margin-bottom: 20px;
     font-family: 'Micro 5', sans-serif;
-    font-size: 35px;
+}
+
+.taskbar-clock {
+    font-size: 14px;
+    padding: 5px;
 }
 
 /* SHUTDOWN SCREEN */
