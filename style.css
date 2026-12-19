@@ -302,7 +302,77 @@ body {
 }
 
 .radio-window {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 450px;
+    min-height: 300px;
+
+    background-color: #f1efef;
+    border: 2px solid #2a442f;
+    border-radius: 4px;
+    box-shadow: 4px 4px 10px #121a16;
+
     display: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.radio-display {
+    background-color: #2a442f;
+    padding: 25px 20px;
+    margin: 20px;
+    border: 3px solid #506a40;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.radio-display h2 {
+    background-color: #d3d075;
+    color: #2a442f;
+    font-family: "Playfair", monospace;
+    font-size: 30px;
+    padding: 15px 10px;
+    margin: 0;
+    border: 2px solid #121a16;
+    border-radius: 3px;
+    box-shadow: inset 0 0 8px #969580;
+}
+
+.radio-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.radio-controls button {
+    background-color: #80193b;
+    color: #f1efef;
+    border: 2px solid #cc2944;
+    border-radius: 4px;
+    font-family: "Press Start 2P", cursive;
+    font-size: 12px;
+    padding: 12px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 #121a16;
+}
+
+.radio-controls button:hover {
+    background-color: #cc2944;
+}
+
+.radio-controls button:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.radio-window {
+    width: 450px;
+    min-height: 330px;
 }
 
 .title-bar {
