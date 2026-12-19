@@ -553,11 +553,16 @@ body {
     color: #80193b;
 }
 
+.start-menu img {
+    width: 64px;
+    height: 64px;
+}
+
 .clock {
     white-space: pre-line;
     text-align: center;
     color: #4a77c9;
-    font-size: 22px;
+    font-size: 16px;
     margin-right: 18px;
     margin-bottom: 20px;
     font-family: 'Micro 5', sans-serif;
