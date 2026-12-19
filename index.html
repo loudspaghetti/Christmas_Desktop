@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Christmas Countdown</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Micro+5&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="desktop">
+        <div class="desktop-icons">
+            <button class="countdown-icon"><img src="assets/icons/countdown icon 128px.png"></button>
+            <button class="movies-icon"><img src="assets/icons/movies icon 128px.png"></button>
+            <button class="radio-icon"><img src="assets/icons/radio icon 128px.png"></button>
+        </div>
+
+        <div class="application-windows">
+            <div class="countdown-window" data-app="countdown">
+                <div class="title-bar">
+                    <span>Christmas_Countdown.exe</span>
+                    <button class="min-button">-</button>
+                    <button class="close-button">X</button>
+                </div>
+                <div class="countdown-heading">
+                    <h1>Christmas Countdown</h1>
+                    <img class=ornament src="assets/icons/ornament icon 96px.png">
+                </div>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <span id="days">00</span>
+                            <p>Days</p>
+                        </div>
+
+                        <div class="countdown-item">
+                            <span id="hours">00</span>
+                            <p>Hours</p>
+                        </div>
+
+                        <div class="countdown-item">
+                            <span id="minutes">00</span>
+                            <p>Minutes</p>
+                        </div>
+
+                        <div class="countdown-item">
+                            <span id="seconds">00</span>
+                            <p>Seconds</p>
+                        </div>
+                    </div>
+                    
+                    <p id="christmasMessage"></p>
+            </div>
+
+            <div class="movies-window" data-app="movies">
+                <div class="title-bar">
+                    <span>Movie_Watchlist.exe</span>
+                    <button class="min-button">-</button>
+                    <button class="close-button">X</button>
+                </div>
+                <div class="movies-heading">
+                    <h1>Christmas Movie Watchlist</h1>
+                </div>
+                <div class="movie-input">
+                    <input type="text" id="movieTitle" placeholder="Enter a movie title...">
+                    <button id="addMovie">Add Movie</button>
+                </div>
+                <div class="movie-list">
+                    <ul id="movieList">
+                        
+                    </ul>
+                    <img src="assets/icons/gift icon.png">
+                </div>
+
+            </div>
+
+            <div class="radio-window" data-app="radio">
+                <div class="title-bar">
+                    <span>Holiday_Radio.exe</span>
+                    <button class="min-button">-</button>
+                    <button class="close-button">X</button>
+                </div>
+                <div class="radio-display">
+                    <h2 id="songTitle">No song playing</h2>
+                </div>
+                <div class="radio-controls">
+                    <button id="previousSong">|◀</button>
+                    <button id="playPause">▶</button>
+                    <button id="nextSong">▶|</button>
+                </div>
+                <audio id="radioPlayer"></audio>
+            </div>
+
+        </div>
+
+        <div class="taskbar">
+            <button class="start-button"><img src="assets/icons/start button 96px.png"></button>
+                <div class="start-menu">
+                    <button class="shutdown-button">◉ Shut Down</button>
+                    <button class="restart-button">↻ Restart</button>
+                </div>
+                
+            <div class="taskbar-apps">
+                <button class="countdown-taskbar"><img src="assets/icons/countdown taskbar.png"></button>
+                <button class="movies-taskbar"><img src="assets/icons/movies taskbar.png"></button>
+                <button class="radio-taskbar"><img src="assets/icons/radio taskbar.png"></button>
+
+            </div>
+            
+            <div class="clock"></div>
+        </div>
+        <div class="shutdown-screen">
+            <p>It is now safe to turn off your computer.</p>
+            <button class="power-on-button">◉ Power On</button>
+        </div>
+    </div>
+   
+</body>
+</html>

@@ -1,0 +1,611 @@
+:root {
+    /* Evergreen */
+    --forest-dark: #121a16;
+    --forest: #2a442f;
+    --moss: #506a40;
+    --leaf: #9dbc55;
+    --sage: #d3d075;
+
+    /* Cranberry */
+    --cranberry: #80193b;
+    --red: #cc2944;
+    --rose: #dd5477;
+
+    /* Wood */
+    --bark: #3b2f1c;
+    --wood: #60352e;
+    --gold-brown: #8c692a;
+    --copper: #d38e44;
+
+    /* Winter */
+    --blue: #4a77c9;
+    --ice-blue: #6ea1c6;
+
+    /* Neutrals */
+    --grey: #c0b9b7;
+    --light-grey: #dbd5d3;
+    --white: #f1efef;
+    --stone: #969580;
+    --taupe: #acaa9b;
+
+    /* Lights */
+    --gold: #f3e67d;
+    --light-gold: #fff9a1;
+    --peach: #e59775;
+    --cream: #f2ce9e;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/*DESKTOP*/
+.desktop {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    background-image: url("assets/background/snowy desktop.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.desktop-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.desktop-icons button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* WINDOWS*/
+.countdown-window {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 450px;
+    min-height: 300px;
+
+    background-color: #f1efef;
+    border: 3px solid #2a442f;
+    border-radius: 4px;
+    box-shadow: 5px 5px 15px rgba(18, 26, 22, 0.4);
+
+    display: none;
+    overflow: hidden;
+}
+
+.countdown-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    padding: 30px 15px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 25px 15px;
+}
+
+.countdown-item {
+    background-color: #2a442f;
+    color: #f1efef;
+
+    width: 80px;
+    padding: 15px 5px;
+
+    text-align: center;
+    border: 2px solid #9dbc55;
+    border-radius: 4px;
+}
+
+.countdown-item span {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    color: #f3e67d;
+    text-shadow: 2px 2px #8c692a;
+}
+
+.countdown-item p {
+    font-family: 'Playfair', monospace;
+    font-size: 20px;
+    color: #d3d075;
+    margin-bottom: 0;
+}
+
+.countdown-window h1 {
+    color: #cc2944;
+    margin-left: 10px;
+}
+
+.countdown-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: 'Playfair', sans-serif;
+    text-shadow: 2px 2px #d3d075;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.countdown-heading h1 {
+    margin-left: 5px;
+    font-size: 35px;
+    text-shadow: 1px 1px 8px #f3e67d;
+}
+
+.countdown-heading img {
+    width: auto;
+    height: auto;
+}
+
+#christmasMessage {
+    text-align: center;
+    font-family: 'Playfair', cursive;
+    font-size: 50px;
+    color: #cc2944;
+    text-shadow: 1px 1px #f3e67d;
+
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.movies-window {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 450px;
+    min-height: 300px;
+
+    background-color: #f1efef;
+    border: 3px solid #2a442f;
+    border-radius: 4px;
+    box-shadow: 5px 5px 15px rgba(18, 26, 22, 0.4);
+
+    display: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+#movieList {
+    list-style: none;
+    width: 80%;
+    margin: 0;
+    padding: 0;
+}
+
+.movie-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    padding: 20px;
+    margin-left: 50px;
+    margin-top: -20px;
+    font-family: 'Playfair', cursive;
+    color: #cc2944;
+    font-weight: 500;
+}
+
+.movie-list img {
+    display: flex;
+    justify-content: center;
+    margin-right: 80px;
+}
+
+#movieList input[type="checkbox"] {
+    accent-color: #506a40;
+    cursor: pointer;
+}
+
+#movieTitle {
+    background-color: #f3f3ed;
+    color: #2a442f;
+
+    border: 2px solid #506a40;
+    border-radius: 3px;
+
+    padding: 8px 10px;
+    font-family: 'VT323', monospace;
+    font-size: 15px;
+
+    outline: none;
+
+    margin-top: -20px;
+
+    width: 200px;
+    box-sizing: border-box;
+}
+
+#movieTitle:focus {
+    border-color: #cc2944;
+    box-shadow: 0 0 5px #cc2944;
+}
+
+#movieList button {
+    display: none;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.watched {
+    text-decoration: line-through;
+    color: #969580;
+}
+
+.movies-heading {
+    text-align: center;
+    padding: 15px 10px;
+}
+
+.movies-heading h1 {
+    font-family: 'Playfair', cursive;
+    font-size: 30px;
+    color: #2a442f;
+    text-shadow: 2px 2px #d3d075;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.movie-input {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px;
+}
+
+#addMovie {
+    background-color: #80193b;
+    color: #f1efef;
+
+    border: 2px solid #cc2944;
+    border-radius: 3px;
+
+    padding: 8px 12px;
+
+    font-family: 'Playfair', cursive;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#addMovie:hover {
+    background-color: #cc2944;
+    color: #fff9a1;
+}
+
+.radio-window {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 450px;
+    min-height: 330px;
+
+    background-color: #f1efef;
+    border: 2px solid #2a442f;
+    border-radius: 4px;
+    box-shadow: 4px 4px 10px #121a16;
+
+    display: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.radio-display {
+    background-color: #2a442f;
+    padding: 25px 20px;
+    margin: 20px;
+    border: 3px solid #506a40;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.radio-display h2 {
+    background-color: #d3d075;
+    color: #2a442f;
+    font-family: "Playfair", monospace;
+    font-size: 30px;
+    padding: 15px 10px;
+    margin: 0;
+    border: 2px solid #121a16;
+    border-radius: 3px;
+    box-shadow: inset 0 0 8px #969580;
+}
+
+.radio-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.radio-controls button {
+    background-color: #80193b;
+    color: #f1efef;
+    border: 2px solid #cc2944;
+    border-radius: 4px;
+    font-family: "Press Start 2P", cursive;
+    font-size: 12px;
+    padding: 12px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 #121a16;
+}
+
+.radio-controls button:hover {
+    background-color: #cc2944;
+}
+
+.radio-controls button:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.title-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 12px;
+
+    background-color: #2a442f;
+    color: #f1efef;
+
+    border-bottom: 3px solid #cc2944;
+
+    font-family: 'Micro 5', cursive;
+    font-size: 25px;
+}
+
+.min-button,
+.close-button {
+    width: 25px;
+    height: 25px;
+
+    border: 2px solid #9dbc55;
+    border-radius: 3px;
+
+    color: #f1efef;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 10px;
+
+    cursor: pointer;
+}
+
+.min-button {
+    background-color: #506a40;
+    margin-left: auto;
+
+}
+
+.close-button {
+    background-color: #80193b;
+}
+
+.min-button:hover {
+    background-color: #9dbc55;
+    color: #121a16;
+}
+
+.close-button:hover {
+    background-color: #cc2944;
+    border-color: #f3e67d;
+}
+
+/*TASKBAR*/
+.taskbar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    
+    width: 100%;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #f1efef;
+    border: none;
+    box-sizing: border-box;
+}
+
+.countdown-taskbar {
+    display: none;
+}
+
+.movies-taskbar {
+    display: none;
+}
+
+.radio-taskbar {
+    display: none;
+}
+
+.taskbar-apps {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.taskbar button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.taskbar-apps button { 
+    position: relative;
+}
+
+
+.start-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    position: absolute;
+    bottom: 85px;
+    left: 0;
+
+    width: 200px;
+    padding: 12px;
+
+    background-color: #2a442f;
+    border: 3px dashed #9dbc55;
+    box-sizing: border-box;
+
+    border-radius: 8px;
+    box-shadow: 4px 4px 12px rgba(18, 26, 22, 0.45);
+
+}
+
+.start-menu.show {
+    display: flex;
+    animation: menuAppear 0.2s ease-out;
+}
+
+.start-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-left: 10px;
+    margin-bottom: 20px;
+
+    font-family: inherit;
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+@keyframes menuAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.start-menu button {
+    width: 100%;
+    padding: 10px 6px;
+
+    background-color: #506a40;
+    color: #cc2944;
+
+    border: 2px solid #9dbc55;
+    border-radius: 4px;
+
+    font-family: 'Micro 5', cursive;
+    font-size: 25px;
+
+    cursor: pointer;
+
+    -webkit-text-stroke: 0.5px #80193b;
+}
+
+.start-menu button:hover {
+    background-color: #9dbc55;
+    color: #80193b;
+}
+
+.clock {
+    white-space: pre-line;
+    text-align: center;
+    color: #4a77c9;
+    font-size: 22px;
+    margin-right: 18px;
+    margin-bottom: 20px;
+    font-family: 'Micro 5', sans-serif;
+    font-size: 35px;
+}
+
+/* SHUTDOWN SCREEN */
+.shutdown-screen {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: #121a16;
+    z-index: 1000;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.shutdown-screen p {
+    font-family: 'Playfair', cursive;
+    font-size: 50px;
+    color: #f3e67d;
+    text-align: center;
+    text-shadow: 2px 2px #8c692a;
+    line-height: 2;
+    max-width: 80%;
+}
+
+.power-on-button {
+    background-color: #80193b;
+    color: #f1efef;
+
+    border: 2px solid #f3e67d;
+    border-radius: 4px;
+
+    padding: 12px 20px;
+
+    font-family: 'Micro 5', cursive;
+    font-size: 30px;
+
+    cursor: pointer;
+
+    box-shadow: 3px 3px 0 #3b2f1c;
+}
+
+.power-on-button:hover {
+    background-color: #cc2944;
+    color: #fff9a1;
+    transform: translateY(-2px);
+}
+
+.power-on-button:active {
+    transform: translateY(2px);
+    box-shadow: 1px 1px 0 #3b2f1c;
+}
